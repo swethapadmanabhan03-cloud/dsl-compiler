@@ -1,0 +1,13 @@
+line_number,token
+1,let
+1,x
+1,=
+1,10
+2,print
+2,x
+3,let
+3,y
+3,=
+3,20
+3,+
+3,30
